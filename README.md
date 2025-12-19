@@ -65,13 +65,14 @@ DerCase mini ITX PC chassis 3D Model<br>
 
 ![anderlogo.png](https://public-cdn.bblmw.cn/avatar/78e6a060-801a-11ef-a799-b3c482989989.jpg?x-oss-process=image/resize,w_60/format,webp)  
 
-> itx爱好者，喜欢装分体水，欢迎关注本人频道
+> itx爱好者，喜欢装分体水，欢迎关注本人频道 
 
 | 平台 Platform   | URL    |
 | ----------- | ----------- |
-| 哔哩哔哩 BiliBili | [Anderの装机实验室](https://space.bilibili.com/13161902) |
-| YouTube | [Ander@Ander6608](https://www.youtube.com/@ander6608) |
-| Makerworld China | [Ander@Ander5588](https://makerworld.com.cn/zh/@Ander5588) |
+| 网站 WebSite | [Anderの装机实验室 - www.anderstudio.top](https://www.anderstudio.top) |
+| 哔哩哔哩 BiliBili | [Anderの装机实验室 - space.bilibili.com/13161902](https://space.bilibili.com/13161902) |
+| YouTube | [Ander@Ander6608 - https://www.youtube.com/@ander6608 ](https://www.youtube.com/@ander6608) |
+| Makerworld China | [Ander@Ander5588 - makerworld.com.cn/zh/@Ander5588](https://makerworld.com.cn/zh/@Ander5588) |
 
 ## 许可证 License
 
