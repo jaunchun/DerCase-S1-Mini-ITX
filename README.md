@@ -71,7 +71,7 @@ DerCase mini ITX PC chassis 3D Model<br>
 | ----------- | ----------- |
 | 网站 WebSite | [Anderの装机实验室 - www.anderstudio.top](https://www.anderstudio.top) |
 | 哔哩哔哩 BiliBili | [Anderの装机实验室 - space.bilibili.com/13161902](https://space.bilibili.com/13161902) |
-| YouTube | [Ander@Ander6608 - https://www.youtube.com/@ander6608 ](https://www.youtube.com/@ander6608) |
+| YouTube | [Ander@Ander6608 - www.youtube.com/@ander6608 ](https://www.youtube.com/@ander6608) |
 | Makerworld China | [Ander@Ander5588 - makerworld.com.cn/zh/@Ander5588](https://makerworld.com.cn/zh/@Ander5588) |
 
 ## 许可证 License
@@ -86,10 +86,10 @@ You shall not share, sub-license, sell, rent, host, transfer, or distribute in a
 
 ## 星标历史 Star History
 
-<a href="https://www.star-history.com/#Moeyukina/DerCase-S1-Mini-ITX&Date">
+<a href="https://www.star-history.com/?repos=Moeyukina%2FDerCase-S1-Mini-ITX&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Moeyukina/DerCase-S1-Mini-ITX&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Moeyukina/DerCase-S1-Mini-ITX&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Moeyukina/DerCase-S1-Mini-ITX&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Moeyukina/DerCase-S1-Mini-ITX&type=date&theme=dark&legend=bottom-right&sealed_token=ixaK9eHUUF--1ASsJ_ZoizxXVmzZmBlKo7drXZhPaXNMVrhnkZbOxOOaccmZEJboDc4C9OoGrNEdFeVKOgc7wzjStpIo0tPtNOXEDYIiYe0WNv3YbHbO8g" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Moeyukina/DerCase-S1-Mini-ITX&type=date&legend=bottom-right&sealed_token=ixaK9eHUUF--1ASsJ_ZoizxXVmzZmBlKo7drXZhPaXNMVrhnkZbOxOOaccmZEJboDc4C9OoGrNEdFeVKOgc7wzjStpIo0tPtNOXEDYIiYe0WNv3YbHbO8g" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Moeyukina/DerCase-S1-Mini-ITX&type=date&legend=bottom-right&sealed_token=ixaK9eHUUF--1ASsJ_ZoizxXVmzZmBlKo7drXZhPaXNMVrhnkZbOxOOaccmZEJboDc4C9OoGrNEdFeVKOgc7wzjStpIo0tPtNOXEDYIiYe0WNv3YbHbO8g" />
  </picture>
 </a>
